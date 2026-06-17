@@ -1,0 +1,139 @@
+WEDDING SHOOT STUDIO — HOMEPAGE CONTENT ARCHITECTURE
+Aesthetic Style: The Earthy Editorial (Alabaster, Espresso, Terracotta, Khaki)
+================================================================================
+
+--- NAVIGATION ---
+Brand Logo Text: W.S.S.
+Menu Item 1: Portfolio
+Menu Item 2: Studio
+
+
+--- SECTION 1: THE IMMERSIVE SPLIT HERO CANVAS ---
+Meta Tag: ESTABLISHED IN 2010 • PAN-INDIA COVERAGE
+Main Headline: Real Moments. Artfully Cherished.
+Body Description: We bypass typical artificial staging to freeze unposed, raw human reactions. Every frame is treated as a piece of heritage art tailored for your family lineage.
+Primary Call-to-Action: INITIATE A CONVERSATION
+
+
+--- SECTION 2: THE CORE PHILOSOPHY METRIC SPREAD ---
+Metric 1 Title: 15+ Years
+Metric 1 Description: Documenting continuous love stories across Indian heritage landscapes and international destinations.
+
+Metric 2 Title: 100% Transparent
+Metric 2 Description: Absolute financial clarity from day zero. No hidden costs or delivery delays, just professional devotion.
+
+Metric 3 Title: Client Referenced
+Metric 3 Description: Built entirely upon the trust of past families who invited us back to document their growing generations.
+
+
+--- SECTION 3: THE MAGAZINE "EDITORIAL SPREAD" (CANDID FOCUS) ---
+Category Tag: CHAPTER ONE — CANDID EMOTIONS
+Main Headline: Poses Are Forgotten. Raw Movements Endure.
+Body Paragraph: True candid photography is captured completely without a cue. It is the subtle, unnoticed tremor in a father’s hands, a shared inside joke during a chaotic ceremony, and unscripted laughter. We document the natural rhythm of your celebration exactly as it breathes.
+Secondary Text Link: VIEW CANDID ESSAYS [ → ]
+
+
+--- SECTION 4: THE WIDE CINEMATIC FILM CELL ---
+Category Tag: CINEMATIC FILMS
+Main Headline: Moving Art Built On Living Legacies.
+Body Paragraph: We leverage the industry's latest high-end production rigs to produce cinema-grade movies. We capture the physical soundscapes, vows, and micro-expressions, translating your wedding days into a timeless heritage film.
+Primary Call-to-Action: PLAY DIRECTORS CUT
+
+
+--- SECTION 5: THE "STAGGERED HORIZON" PRE-WEDDING GALLERY ---
+Category Tag: DESIGNED COURTSHIPS
+Main Headline: Concept Shoots Outside the Traditional Box.
+Body Paragraph: Pre-wedding encounters mapped out in highly curated architectural spaces, wild landscapes, and deep emotional frames chosen specifically to match your identity.
+Image Caption 01: [ THE ROSEATE, DELHI — 018 ]
+Image Caption 02: [ AMAN-I-KHÁS, RANTHAMBORE — 047 ]
+
+
+--- SECTION 6: THE MILESTONE CAROUSEL ---
+Milestone 01 Heading: 01. Ring & Engagement Ceremonies
+Milestone 01 Description: Documenting the official precursor to the legacy.
+
+Milestone 02 Heading: 02. Maternity & New Dawn Shoots
+Milestone 02 Description: Honoring the intimate expansion of your family unit.
+
+Milestone 03 Heading: 03. Fine Art Corporate & Cultural Galas
+Milestone 03 Description: Precision documentation engineered for high-tier professional milestones.
+
+
+--- SECTION 7: THE DIRECT TRANSPARENCY MANIFESTO ---
+Section Label: OUR UNBENDING OATH
+Main Headline: We Build Lasting Relationships, Not Swift Transactions.
+Manifesto Paragraph: From your initial contact to the final physical delivery of your handcrafted wedding lookbook albums, we provide an unedited breakdown of costs and timelines. No surprise fees, no premium hidden add-ons during delivery season. We treat your investment with absolute professional reverence.
+
+
+--- SECTION 8: THE INTERACTIVE CHAPTER LOVE-STORY TESTIMONIAL ---
+Main Block Quote: “They captured the quiet sighs, the loud laughs, and everything in between. Looking through our gallery brings back the exact feeling of the golden hour in Jaipur.”
+Author Citation: — Devika & Rohan Malhotra, Winter 2025
+
+Interactive Navigation Tabs:
+Tab 01: [ 01 / DEVIKA & ROHAN ]
+Tab 02: [ 02 / ANANYA & KABIR ]
+Tab 03: [ 03 / PRIYA & AMIT ]
+
+
+--- SECTION 9: THE CURATED VENUE ARCHIVE & LOCATION GUIDES ---
+Main Section Headline: Regional Mastery.
+
+Location 01 Title: Delhi NCR / Gurgaon
+Location 01 Description: Mastery of modern estate shoots and heritage farmhouse lighting.
+
+Location 02 Title: Rajasthan Destinations
+Location 02 Description: Handling harsh desert exposures and royal palace scales.
+
+Location 03 Title: Uttar Pradesh (Varanasi/Lucknow)
+Location 03 Description: Navigating ancient river ghats and traditional lighting setups.
+
+
+--- SECTION 10: THE INTERACTIVE PROCESS TIMELINE ---
+Timeline Step 01: 01 Discovery
+Step 01 Description: Digital mood-boarding and strict timeline synchronization.
+
+Timeline Step 02: 02 The Shoot
+Step 02 Description: Unobtrusive, dual-team execution utilizing synchronized high-end camera rigs.
+
+Timeline Step 03: 03 The Selection
+Step 03 Description: Transparent online client portals to choose your preferred raw frames securely.
+
+Timeline Step 04: 04 The Curation
+Step 04 Description: Exact digital retouching, color-grading, and physical binding of premium heirloom albums delivered within 60 days.
+
+
+--- SECTION 11: THE ATELIER RESERVATION STUDIO ---
+Left Column Statement: Commission Our Vision.
+Left Column Body: Due to our commitment to direct involvement and uncompromised post-production craftsmanship, our calendar is capped at a strictly limited number of luxury weddings each seasonal cycle.
+
+Right Column Interactive Sentence Form:
+"Greetings Wedding Shoot Studio. My name is [your name] and our celebration unfolds during the season of [Winter 2026 / Spring 2027]. We are hosting our dream ceremony inside the city of [your location]. You can reach our personal inbox at [email address] to initiate our collective visual legacy."
+
+Form Submission Button: SECURE YOUR ASSIGNMENT DATE
+
+
+--- SECTION 12: THE CURATED STUDIO FOOTER ---
+Footer Brand Statement: WEDDING SHOOT STUDIO
+Footer Sub-text: Est. 2010. Grounded in Gurgaon, serving global destinations with unbending visual artistry.
+
+Column 1 Header: Explore
+Column 1 Links:
+- Studio Portfolios
+- Candid Archives
+- Cinema Reels
+- Heritage Logbooks
+
+Column 2 Header: Company
+Column 2 Links:
+- Strategic Pricing Ethics
+- Client Testimonials
+- Career Coordinates
+- Journal Stories
+
+Column 3 Header: Engagement
+Column 3 Links:
+- Say Hello to Beautiful Moments.
+- WhatsApp Connect
+- Schedule Instant Callback
+
+Copyright Notice: Copyright © 2026 Wedding Shoot Studio. Developed with Next.js Core Engineering. All rights reserved.
